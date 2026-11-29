@@ -49,15 +49,7 @@
 - Generative gallery restyle for hero and projects
 - <sub>[+1 more](https://github.com/7shep/dev-website/commits?author=7shep)</sub>
 
-#### Sat, Nov 14
-**[lucent](https://github.com/7shep/lucent)**
-- Show a mini timeline on the pill, fix paused icon (#15) <sub>`pill`</sub>
-- Hide with SW_HIDE to match the raw show
-- Keep the pill put when it is clicked; show without activating
-- Rebuild the hit region when the pill changes monitor or DPI
-- <sub>[+11 more](https://github.com/7shep/lucent/commits?author=7shep)</sub>
-
-<sub>Auto-written from my public commits · updated Nov 25, 2026</sub>
+<sub>Auto-written from my public commits · updated Nov 29, 2026</sub>
 <!-- devlog:end -->
 
 </details>
