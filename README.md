@@ -41,15 +41,7 @@
 **[newbrain](https://github.com/7shep/newbrain)**
 - Ignore local youtube/ working folder
 
-#### Mon, Nov 16
-**[dev-website](https://github.com/7shep/dev-website)**
-- Trim env values and log the OAuth error code on token refresh failure <sub>`spotify`</sub>
-- Restore single-column mobile layout for About and skills; drop gym footnote
-- Live About section, reorder sections, remove contact
-- Generative gallery restyle for hero and projects
-- <sub>[+1 more](https://github.com/7shep/dev-website/commits?author=7shep)</sub>
-
-<sub>Auto-written from my public commits · updated Nov 29, 2026</sub>
+<sub>Auto-written from my public commits · updated Nov 30, 2026</sub>
 <!-- devlog:end -->
 
 </details>
