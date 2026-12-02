@@ -19,6 +19,27 @@
 <summary>Every commit, last two weeks</summary>
 
 <!-- devlog:start -->
+#### Tue, Dec 1
+**[newbrain](https://github.com/7shep/newbrain)**
+- Default notes folder is personal-notes/ when the checkout has one
+- Ask can read any note, read-only
+- Ask sees the internship tracker, nudges and ideas
+- Keep open Ask views in step with Saved panels; strip control chars
+- <sub>[+1 more](https://github.com/7shep/newbrain/commits?author=7shep)</sub>
+
+#### Mon, Nov 30
+**[newbrain](https://github.com/7shep/newbrain)**
+- Hide the ask bar until it's wanted
+- Send voice requests to every open tab
+- Mic button for voice-controls; show voice agents' results
+- Remove the morning Discord notification
+- <sub>[+5 more](https://github.com/7shep/newbrain/commits?author=7shep)</sub>
+
+**[voice-controls](https://github.com/7shep/voice-controls)**
+- Every open Brain tab picks up page commands
+- Optional Brain-first routing, silent mode, and a cancel phrase
+- Drive Brain's open page by voice
+
 #### Tue, Nov 24
 **[fun](https://github.com/7shep/fun)**
 - Last Call Round screens: shared prompt, pick-up-to-3 voting, results
@@ -41,7 +62,7 @@
 **[newbrain](https://github.com/7shep/newbrain)**
 - Ignore local youtube/ working folder
 
-<sub>Auto-written from my public commits · updated Nov 30, 2026</sub>
+<sub>Auto-written from my public commits · updated Dec 01, 2026</sub>
 <!-- devlog:end -->
 
 </details>
