@@ -8,11 +8,11 @@
 ## 📓 Dev log
 
 <!-- devlog-posts:start -->
+**Dec 2** · Yesterday I mostly worked on Brain. Ask can now read any note, save the panels it builds and reuse them, and see the internship tracker, nudges and ideas. I also added a Today view and made Brain pick up the notes folder on its own: it defaults to personal-notes/ when the checkout has one. On the voice-controls side, I added optional Brain-first routing, a silent mode and a cancel phrase.
+
 **Dec 1** · Yesterday I put most of my time into Brain. You can now drive its open page by voice through voice-controls, with a mic button and results from the voice agents, and requests go to every open tab. I also added a Today view, pages built from Ask, and a generative tile board with Arrange and Ask your notes. Smaller fixes: Up next refreshes hourly, and saved phone answers survive a lone surrogate.
 
 **Nov 17** · Yesterday I gave my personal site, dev-website, a bigger overhaul. I added a live About section, a Clubs section, and a generative gallery look for the hero and projects, and I trimmed the featured projects, reordered sections, and dropped contact. I also fixed the mobile layout so About and skills go back to a single column. Separately, I stopped the Spotify token refresh from choking on stray whitespace in env values.
-
-**Nov 16** · Yesterday I rebuilt my personal site, dev-website, into something more like a generative gallery. The hero and projects got restyled, and I added a Clubs section, trimmed the featured projects, and made the About section live. I also moved the sections around and removed the contact one. On the Spotify side, token refresh now trims env values and logs the OAuth error code when it fails.
 <!-- devlog-posts:end -->
 
 <details>
