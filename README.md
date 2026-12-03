@@ -58,11 +58,7 @@
 **[voice-controls](https://github.com/7shep/voice-controls)**
 - Say "timed out" instead of reading the command line aloud
 
-#### Tue, Nov 17
-**[newbrain](https://github.com/7shep/newbrain)**
-- Ignore local youtube/ working folder
-
-<sub>Auto-written from my public commits · updated Dec 01, 2026</sub>
+<sub>Auto-written from my public commits · updated Dec 03, 2026</sub>
 <!-- devlog:end -->
 
 </details>
