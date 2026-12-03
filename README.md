@@ -8,11 +8,11 @@
 ## 📓 Dev log
 
 <!-- devlog-posts:start -->
+**Dec 3** · Yesterday I made Brain smarter about where it looks for notes. If the checkout has a personal-notes/ folder, that's now the default notes folder, so I don't have to point it there by hand. It's a small change, but it means Brain opens on my real notes instead of the example ones.
+
 **Dec 2** · Yesterday I mostly worked on Brain. Ask can now read any note, save the panels it builds and reuse them, and see the internship tracker, nudges and ideas. I also added a Today view and made Brain pick up the notes folder on its own: it defaults to personal-notes/ when the checkout has one. On the voice-controls side, I added optional Brain-first routing, a silent mode and a cancel phrase.
 
 **Dec 1** · Yesterday I put most of my time into Brain. You can now drive its open page by voice through voice-controls, with a mic button and results from the voice agents, and requests go to every open tab. I also added a Today view, pages built from Ask, and a generative tile board with Arrange and Ask your notes. Smaller fixes: Up next refreshes hourly, and saved phone answers survive a lone surrogate.
-
-**Nov 17** · Yesterday I gave my personal site, dev-website, a bigger overhaul. I added a live About section, a Clubs section, and a generative gallery look for the hero and projects, and I trimmed the featured projects, reordered sections, and dropped contact. I also fixed the mobile layout so About and skills go back to a single column. Separately, I stopped the Spotify token refresh from choking on stray whitespace in env values.
 <!-- devlog-posts:end -->
 
 <details>
