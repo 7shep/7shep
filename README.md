@@ -8,11 +8,11 @@
 ## 📓 Dev log
 
 <!-- devlog-posts:start -->
+**Dec 4** · Yesterday I reworked Brain's main view. A new Split Focus Stage replaces Today and Ask, and the Alpine theme is now the default. Ask generates a ring, plan and checklist, pinned panels show on Today under the timeline, and I added an unpin button. I also rewrote the README to explain the fork, and voice-controls now gates Whisper behind an openWakeWord "hey claude" model.
+
 **Dec 3** · Yesterday I made Brain smarter about where it looks for notes. If the checkout has a personal-notes/ folder, that's now the default notes folder, so I don't have to point it there by hand. It's a small change, but it means Brain opens on my real notes instead of the example ones.
 
 **Dec 2** · Yesterday I mostly worked on Brain. Ask can now read any note, save the panels it builds and reuse them, and see the internship tracker, nudges and ideas. I also added a Today view and made Brain pick up the notes folder on its own: it defaults to personal-notes/ when the checkout has one. On the voice-controls side, I added optional Brain-first routing, a silent mode and a cancel phrase.
-
-**Dec 1** · Yesterday I put most of my time into Brain. You can now drive its open page by voice through voice-controls, with a mic button and results from the voice agents, and requests go to every open tab. I also added a Today view, pages built from Ask, and a generative tile board with Arrange and Ask your notes. Smaller fixes: Up next refreshes hourly, and saved phone answers survive a lone surrogate.
 <!-- devlog-posts:end -->
 
 <details>
