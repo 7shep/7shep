@@ -19,16 +19,20 @@
 <summary>Every commit, last two weeks</summary>
 
 <!-- devlog:start -->
-#### Thu, Dec 3
-**[voice-controls](https://github.com/7shep/voice-controls)**
-- Gate Whisper behind an openWakeWord "hey claude" model
+#### Fri, Dec 4
+**[newbrain](https://github.com/7shep/newbrain)**
+- Mic listener is opt-in, never auto-started on page load
 
+#### Thu, Dec 3
 **[newbrain](https://github.com/7shep/newbrain)**
 - Unpin button for pinned panels
 - Pinned panels show on Today under the timeline
 - The orbit keeps its own height and stays in view on long Ask views
 - Today's header is its own card; stage panels stop fading out
 - <sub>[+7 more](https://github.com/7shep/newbrain/commits?author=7shep)</sub>
+
+**[voice-controls](https://github.com/7shep/voice-controls)**
+- Gate Whisper behind an openWakeWord "hey claude" model
 
 #### Tue, Dec 1
 **[newbrain](https://github.com/7shep/newbrain)**
@@ -39,17 +43,17 @@
 - <sub>[+1 more](https://github.com/7shep/newbrain/commits?author=7shep)</sub>
 
 #### Mon, Nov 30
-**[voice-controls](https://github.com/7shep/voice-controls)**
-- Every open Brain tab picks up page commands
-- Optional Brain-first routing, silent mode, and a cancel phrase
-- Drive Brain's open page by voice
-
 **[newbrain](https://github.com/7shep/newbrain)**
 - Hide the ask bar until it's wanted
 - Send voice requests to every open tab
 - Mic button for voice-controls; show voice agents' results
 - Remove the morning Discord notification
 - <sub>[+5 more](https://github.com/7shep/newbrain/commits?author=7shep)</sub>
+
+**[voice-controls](https://github.com/7shep/voice-controls)**
+- Every open Brain tab picks up page commands
+- Optional Brain-first routing, silent mode, and a cancel phrase
+- Drive Brain's open page by voice
 
 #### Tue, Nov 24
 **[fun](https://github.com/7shep/fun)**
@@ -58,12 +62,6 @@
 - Rewrite Quip Shots prompts as a spicy college deck (109 prompts)
 - Per-player levels and NHIE blind mode
 - <sub>[+19 more](https://github.com/7shep/fun/commits?author=7shep)</sub>
-
-#### Fri, Nov 20
-**[dev-website](https://github.com/7shep/dev-website)**
-- Add MCP-Linter to selected work
-- No light-theme flash, single-signal pause control, Safari dialog focus
-- Design critique fixes — framed project work, contact, a11y floor
 
 <sub>Auto-written from my public commits · updated Dec 04, 2026</sub>
 <!-- devlog:end -->
