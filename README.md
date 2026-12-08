@@ -19,6 +19,12 @@
 <summary>Every commit, last two weeks</summary>
 
 <!-- devlog:start -->
+#### Tue, Dec 8
+**[newbrain](https://github.com/7shep/newbrain)**
+- Ask view: bento grid under a header strip, with Spread and Hub layouts
+- Ask view: rings, bars, countdowns, related notes, reminders and mood tint
+- Ask view: stat widgets above panels, generative-ui skill on every ask
+
 #### Fri, Dec 4
 **[newbrain](https://github.com/7shep/newbrain)**
 - Mic listener is opt-in, never auto-started on page load
@@ -63,7 +69,7 @@
 - Per-player levels and NHIE blind mode
 - <sub>[+19 more](https://github.com/7shep/fun/commits?author=7shep)</sub>
 
-<sub>Auto-written from my public commits · updated Dec 04, 2026</sub>
+<sub>Auto-written from my public commits · updated Dec 08, 2026</sub>
 <!-- devlog:end -->
 
 </details>
