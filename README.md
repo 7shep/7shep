@@ -20,6 +20,11 @@
 
 <!-- devlog:start -->
 #### Tue, Dec 8
+**[dev-website](https://github.com/7shep/dev-website)**
+- Brain card shows the app's orange B logo instead of a video still
+- Retitle to Brain and lead with the voice-driven generated UI
+- Add Brain generative UI to selected work, with its demo video
+
 **[newbrain](https://github.com/7shep/newbrain)**
 - Ask view: bento grid under a header strip, with Spread and Hub layouts
 - Ask view: rings, bars, countdowns, related notes, reminders and mood tint
@@ -61,15 +66,7 @@
 - Optional Brain-first routing, silent mode, and a cancel phrase
 - Drive Brain's open page by voice
 
-#### Tue, Nov 24
-**[fun](https://github.com/7shep/fun)**
-- Last Call Round screens: shared prompt, pick-up-to-3 voting, results
-- Quip Shots: Last Call Round after round 2 (one prompt for all, 3 votes each, tripled stakes)
-- Rewrite Quip Shots prompts as a spicy college deck (109 prompts)
-- Per-player levels and NHIE blind mode
-- <sub>[+19 more](https://github.com/7shep/fun/commits?author=7shep)</sub>
-
-<sub>Auto-written from my public commits · updated Dec 08, 2026</sub>
+<sub>Auto-written from my public commits · updated Dec 09, 2026</sub>
 <!-- devlog:end -->
 
 </details>
