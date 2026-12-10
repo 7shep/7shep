@@ -19,16 +19,22 @@
 <summary>Every commit, last two weeks</summary>
 
 <!-- devlog:start -->
-#### Tue, Dec 8
-**[dev-website](https://github.com/7shep/dev-website)**
-- Brain card shows the app's orange B logo instead of a video still
-- Retitle to Brain and lead with the voice-driven generated UI
-- Add Brain generative UI to selected work, with its demo video
+#### Wed, Dec 9
+**[newbrain](https://github.com/7shep/newbrain)**
+- Make Stained glass the default, set in Anthropic Sans
+- Add Stained glass (Day / Night)
+- Ask view layouts use the full window width
 
+#### Tue, Dec 8
 **[newbrain](https://github.com/7shep/newbrain)**
 - Ask view: bento grid under a header strip, with Spread and Hub layouts
 - Ask view: rings, bars, countdowns, related notes, reminders and mood tint
 - Ask view: stat widgets above panels, generative-ui skill on every ask
+
+**[dev-website](https://github.com/7shep/dev-website)**
+- Brain card shows the app's orange B logo instead of a video still
+- Retitle to Brain and lead with the voice-driven generated UI
+- Add Brain generative UI to selected work, with its demo video
 
 #### Fri, Dec 4
 **[newbrain](https://github.com/7shep/newbrain)**
