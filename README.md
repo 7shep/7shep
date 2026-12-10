@@ -8,11 +8,11 @@
 ## 📓 Dev log
 
 <!-- devlog-posts:start -->
+**Dec 10** · Yesterday I gave Brain's Ask view layouts the full window width, so they stop sitting in a narrow column on wide screens. Today I added a Stained glass theme with Day and Night variants, then made it Brain's default, set in Anthropic Sans. It replaces Alpine as the first thing you see when the app opens.
+
 **Dec 9** · Yesterday I gave Brain's Ask view a real layout. It's now a bento grid under a header strip, with Spread and Hub layouts, plus stat widgets above the panels. Panels can show rings, bars, countdowns, related notes, reminders and a mood tint, and the generative-ui skill now runs on every ask. I also updated my dev website to lead with Brain's voice-driven generated UI, with its demo video and the orange B logo.
 
 **Dec 5** · Yesterday I mostly polished Brain's new stage. The timeline now points at what's next, Actions are capped, and the orbit keeps its own height so it stays in view on long Ask pages. I also made the voice mic opt-in, so it never starts on page load. On voice-controls, Whisper now waits behind an openWakeWord "hey claude" model.
-
-**Dec 4** · Yesterday I reworked Brain's main view. A new Split Focus Stage replaces Today and Ask, and the Alpine theme is now the default. Ask generates a ring, plan and checklist, pinned panels show on Today under the timeline, and I added an unpin button. I also rewrote the README to explain the fork, and voice-controls now gates Whisper behind an openWakeWord "hey claude" model.
 <!-- devlog-posts:end -->
 
 <details>
