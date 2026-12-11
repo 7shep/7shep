@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Alex</h1>
 <h3 align="center">A passionate student coding misc projects in his free time!</h3>
 
-- 👯 I’m looking to collaborate on **anything!**
+- 👯 I’m looking to collaborate on **Open-Source Machine Learning Projects!**
 
 - 👨‍💻 All of my projects are available at [https://alexshepherd.dev](https://alexshepherd.dev)
 
