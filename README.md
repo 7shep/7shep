@@ -8,11 +8,11 @@
 ## 📓 Dev log
 
 <!-- devlog-posts:start -->
+**Dec 11** · Yesterday I added a Stained glass theme to Brain, with Day and Night variants, then made it the default and set it in Anthropic Sans. It's the first thing you see when the app opens now, in place of Alpine. Small change, but it's the screen I look at most.
+
 **Dec 10** · Yesterday I gave Brain's Ask view layouts the full window width, so they stop sitting in a narrow column on wide screens. Today I added a Stained glass theme with Day and Night variants, then made it Brain's default, set in Anthropic Sans. It replaces Alpine as the first thing you see when the app opens.
 
 **Dec 9** · Yesterday I gave Brain's Ask view a real layout. It's now a bento grid under a header strip, with Spread and Hub layouts, plus stat widgets above the panels. Panels can show rings, bars, countdowns, related notes, reminders and a mood tint, and the generative-ui skill now runs on every ask. I also updated my dev website to lead with Brain's voice-driven generated UI, with its demo video and the orange B logo.
-
-**Dec 5** · Yesterday I mostly polished Brain's new stage. The timeline now points at what's next, Actions are capped, and the orbit keeps its own height so it stays in view on long Ask pages. I also made the voice mic opt-in, so it never starts on page load. On voice-controls, Whisper now waits behind an openWakeWord "hey claude" model.
 <!-- devlog-posts:end -->
 
 <details>
