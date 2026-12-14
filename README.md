@@ -4,8 +4,9 @@
 - I’m looking to collaborate on **Open-Source Machine Learning Projects!**
 - I'm currently working on [**nfLLM**](https://github.com/7shep/nfllm)
 - All of my projects are available at [https://alexshepherd.dev](https://alexshepherd.dev)
-- Python - TypeScript - PyTorch - React - Postgres SQL 
+
 </details>
+- Python - TypeScript - PyTorch - React - Postgres SQL 
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
