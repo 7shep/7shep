@@ -1,79 +1,9 @@
 <h1 align="center">Hi, I'm Alex</h1>
 <h3 align="center">A passionate student coding misc projects in his free time!</h3>
 
-- 👯 I’m looking to collaborate on **Open-Source Machine Learning Projects!**
-
-- 👨‍💻 All of my projects are available at [https://alexshepherd.dev](https://alexshepherd.dev)
-
-## 📓 Dev log
-
-<!-- devlog-posts:start -->
-**Dec 11** · Yesterday I added a Stained glass theme to Brain, with Day and Night variants, then made it the default and set it in Anthropic Sans. It's the first thing you see when the app opens now, in place of Alpine. Small change, but it's the screen I look at most.
-
-**Dec 10** · Yesterday I gave Brain's Ask view layouts the full window width, so they stop sitting in a narrow column on wide screens. Today I added a Stained glass theme with Day and Night variants, then made it Brain's default, set in Anthropic Sans. It replaces Alpine as the first thing you see when the app opens.
-
-**Dec 9** · Yesterday I gave Brain's Ask view a real layout. It's now a bento grid under a header strip, with Spread and Hub layouts, plus stat widgets above the panels. Panels can show rings, bars, countdowns, related notes, reminders and a mood tint, and the generative-ui skill now runs on every ask. I also updated my dev website to lead with Brain's voice-driven generated UI, with its demo video and the orange B logo.
-<!-- devlog-posts:end -->
-
-<details>
-<summary>Every commit, last two weeks</summary>
-
-<!-- devlog:start -->
-#### Wed, Dec 9
-**[newbrain](https://github.com/7shep/newbrain)**
-- Make Stained glass the default, set in Anthropic Sans
-- Add Stained glass (Day / Night)
-- Ask view layouts use the full window width
-
-#### Tue, Dec 8
-**[newbrain](https://github.com/7shep/newbrain)**
-- Ask view: bento grid under a header strip, with Spread and Hub layouts
-- Ask view: rings, bars, countdowns, related notes, reminders and mood tint
-- Ask view: stat widgets above panels, generative-ui skill on every ask
-
-**[dev-website](https://github.com/7shep/dev-website)**
-- Brain card shows the app's orange B logo instead of a video still
-- Retitle to Brain and lead with the voice-driven generated UI
-- Add Brain generative UI to selected work, with its demo video
-
-#### Fri, Dec 4
-**[newbrain](https://github.com/7shep/newbrain)**
-- Mic listener is opt-in, never auto-started on page load
-
-#### Thu, Dec 3
-**[newbrain](https://github.com/7shep/newbrain)**
-- Unpin button for pinned panels
-- Pinned panels show on Today under the timeline
-- The orbit keeps its own height and stays in view on long Ask views
-- Today's header is its own card; stage panels stop fading out
-- <sub>[+7 more](https://github.com/7shep/newbrain/commits?author=7shep)</sub>
-
-**[voice-controls](https://github.com/7shep/voice-controls)**
-- Gate Whisper behind an openWakeWord "hey claude" model
-
-#### Tue, Dec 1
-**[newbrain](https://github.com/7shep/newbrain)**
-- Default notes folder is personal-notes/ when the checkout has one
-- Ask can read any note, read-only
-- Ask sees the internship tracker, nudges and ideas
-- Keep open Ask views in step with Saved panels; strip control chars
-- <sub>[+1 more](https://github.com/7shep/newbrain/commits?author=7shep)</sub>
-
-#### Mon, Nov 30
-**[newbrain](https://github.com/7shep/newbrain)**
-- Hide the ask bar until it's wanted
-- Send voice requests to every open tab
-- Mic button for voice-controls; show voice agents' results
-- Remove the morning Discord notification
-- <sub>[+5 more](https://github.com/7shep/newbrain/commits?author=7shep)</sub>
-
-**[voice-controls](https://github.com/7shep/voice-controls)**
-- Every open Brain tab picks up page commands
-- Optional Brain-first routing, silent mode, and a cancel phrase
-- Drive Brain's open page by voice
-
-<sub>Auto-written from my public commits · updated Dec 09, 2026</sub>
-<!-- devlog:end -->
+- I’m looking to collaborate on **Open-Source Machine Learning Projects!**
+- I'm currently working on [**nfLLM**](https://github.com/7shep/nfllm)
+- All of my projects are available at [https://alexshepherd.dev](https://alexshepherd.dev)
 
 </details>
 
