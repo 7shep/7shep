@@ -6,7 +6,7 @@
 - All of my projects are available at [https://alexshepherd.dev](https://alexshepherd.dev)
 
 </details>
-- Python - TypeScript - PyTorch - React - Postgres SQL 
+Python - TypeScript - PyTorch - React - Postgres SQL 
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
