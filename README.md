@@ -1,5 +1,7 @@
 <h1 align="center">Hi, I'm Alex</h1>
 <h3 align="center">A passionate student coding misc projects in his free time!</h3>
+<h4>Director of Web Development @ QMIND</h4>
+<h4>Development Executive @ QWeb</h4>
 
 - I’m looking to collaborate on **Open-Source Machine Learning Projects!**
 - I'm currently working on [**nfLLM**](https://github.com/7shep/nfllm) and [**Lemma**](https://github.com/7shep/lemma)
