@@ -2,7 +2,7 @@
 <h3 align="center">A passionate student coding misc projects in his free time!</h3>
 
 - I’m looking to collaborate on **Open-Source Machine Learning Projects!**
-- I'm currently working on [**nfLLM**](https://github.com/7shep/nfllm)
+- I'm currently working on [**nfLLM**](https://github.com/7shep/nfllm) and [**Lemma**](https://github.com/7shep/lemma)
 - All of my projects are available at [https://alexshepherd.dev](https://alexshepherd.dev)
 
 </details>
